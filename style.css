@@ -1,0 +1,299 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* =================================
+   Custom Responsive Helpers 
+   ================================= */
+@media (max-width: 768px) {
+    .pl-small-0 {
+        padding-left: 0 !important;
+    }
+
+    .header_carousel .carousel-item img {
+        height: auto;
+    }
+
+    .pl-small-15 {
+        padding-left: 15px !important;
+    }
+
+    .mt-small-5 {
+        margin-top: 3rem !important;
+    }
+
+    .mb-small-5 {
+        margin-bottom: 3rem !important;
+    }
+}
+
+/* =================================
+/* =================================
+   Header & Navbar 
+   ================================= */
+.info {
+    background: #f8f9fa;
+}
+
+.header_menu {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    background-color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 0.5rem 0;
+}
+
+.navbar-light .navbar-nav .nav-item {
+    padding: 0 15px;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color: #555;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-item.active .nav-link {
+    color: #007bff;
+}
+
+/* Underline hover effect */
+.navbar-light .navbar-nav .nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #007bff;
+    bottom: -5px;
+    left: 0;
+    transition: width 0.3s;
+}
+
+.navbar-light .navbar-nav .nav-link:hover::after,
+.navbar-light .navbar-nav .nav-item.active .nav-link::after {
+    width: 100%;
+}
+
+.search .btn-outline-primary {
+    border-radius: 20px;
+    padding: 5px 20px;
+    border-color: #007bff;
+    color: #007bff;
+    font-weight: 600;
+}
+
+.search .btn-outline-primary:hover {
+    background-color: #007bff;
+    color: #fff;
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
+}
+
+.cart i {
+    color: #333;
+    transition: color 0.3s;
+}
+
+.cart:hover i {
+    color: #007bff;
+}
+
+.cart .badge {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    font-size: 0.7rem;
+    padding: 4px 6px;
+    border-radius: 50%;
+}
+
+.cart a {
+    position: relative;
+    display: inline-block;
+}
+
+/* =================================
+   Carousel Section 
+   ================================= */
+.header_carousel .carousel-item img {
+    height: 600px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .header_carousel .carousel-item img {
+        height: 350px;
+    }
+}
+
+/* =================================
+   Products Section 
+   ================================= */
+.single_product {
+    transition: all 0.3s ease;
+    border: 1px solid #f0f0f0;
+    background: #fff;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.single_product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+.product_img {
+    position: relative;
+    overflow: hidden;
+}
+
+.product_img img {
+    transition: 0.3s;
+}
+
+.single_product:hover .product_img img {
+    transform: scale(1.05);
+}
+
+.new_product {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 10;
+}
+
+/* Product Ratings */
+.product-ratting i {
+    color: #ffc107;
+    /* Yellow for filled stars */
+    font-size: 0.9rem;
+}
+
+.product-ratting i.low-star {
+    color: #e4e4e4;
+    /* Gray for empty stars */
+}
+
+.price span {
+    font-size: 1.1rem;
+    color: #333;
+}
+
+/* =================================
+   Features Section 
+   ================================= */
+.feature {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.feature .shadow {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.feature .shadow:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* =================================
+   Footer 
+   ================================= */
+.footer_section {
+    background-color: #222;
+    color: #ddd;
+}
+
+.footer_title h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.footer_links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer_links ul li {
+    margin-bottom: 10px;
+}
+
+.footer_links ul li a {
+    color: #bbb;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer_links ul li a:hover {
+    color: #fff;
+    padding-left: 5px;
+}
+
+/* =================================
+   Back to Top Button 
+   ================================= */
+.backtop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 999;
+}
+
+#button {
+    display: inline-block;
+    background-color: #fff;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    border-radius: 4px;
+    line-height: 35px;
+    transition: background-color .3s, opacity .5s, visibility .5s;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+#button:hover {
+    cursor: pointer;
+    background-color: #333;
+}
+
+#button:hover i {
+    color: #fff !important;
+}
+
+#button:active {
+    background-color: #555;
+}
+
+/* =================================
+   Text Logo Styling 
+   ================================= */
+.brand-logo {
+    font-weight: 800;
+    font-size: 1.8rem;
+    color: #111;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+    display: flex;
+    align-items: center;
+}
+
+.brand-logo span {
+    color: #007bff;
+}
+
+.brand-logo i {
+    font-size: 1.4rem;
+    margin-right: 8px;
+    color: #007bff;
+}
